@@ -1,1 +1,3 @@
-Welcome to the ProjectX wiki!
+ProjectX is the successor to the short-lived ProjectW: https://github.com/p-han-tom/projectw. A few months ago, we tried to make a game with the LibGDX library for Java. However, this did not go as planned. Coding was tedious and tiresome and overall, our code felt inelegant and awkward. It truly was too herculean of an effort.
+
+Months later, we have decided to switch over to the Unity engine to make our game. Unity allows us to worry less about animations, camera movement, and other aspects of the game so that we can put our full effort into fleshing out other stuff.   

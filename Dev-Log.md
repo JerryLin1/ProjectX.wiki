@@ -1,6 +1,6 @@
 # June. 24
 
-[![Image from Gyazo](https://i.gyazo.com/c46215ae99850629c6f4fe41b9efde90.gif)](https://gyazo.com/c46215ae99850629c6f4fe41b9efde90)
+[![Image from Gyazo](https://i.gyazo.com/f2babd62967787825d4f4c3a4734a419.gif)](https://gyazo.com/f2babd62967787825d4f4c3a4734a419)
 [![Image from Gyazo](https://i.gyazo.com/e90ddc6287d42ecf972eff1337640419.gif)](https://gyazo.com/e90ddc6287d42ecf972eff1337640419)
 [![Image from Gyazo](https://i.gyazo.com/0630864784ae0d07fcba672b998ac866.gif)](https://gyazo.com/0630864784ae0d07fcba672b998ac866)
 

@@ -15,7 +15,7 @@ Huge progress was made today:
 
 # June. 24
 
-[![Image from Gyazo](https://i.gyazo.com/bdf15b9ebfc97f2825c536badc17feee.gif)](https://gyazo.com/bdf15b9ebfc97f2825c536badc17feee)
+[![Image from Gyazo](https://i.gyazo.com/2b4eec9cbd44d069aaa3217a7d86d7a8.gif)](https://gyazo.com/2b4eec9cbd44d069aaa3217a7d86d7a8)
 [![Image from Gyazo](https://i.gyazo.com/e90ddc6287d42ecf972eff1337640419.gif)](https://gyazo.com/e90ddc6287d42ecf972eff1337640419)
 [![Image from Gyazo](https://i.gyazo.com/0630864784ae0d07fcba672b998ac866.gif)](https://gyazo.com/0630864784ae0d07fcba672b998ac866)
 

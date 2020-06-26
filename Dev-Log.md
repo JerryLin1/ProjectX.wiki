@@ -2,8 +2,6 @@
 
 Creating and joining multiplayer lobbies!
 [![Image from Gyazo](https://i.gyazo.com/e0b9d51e03e8ec8ea6ab7b50ef02e5a8.gif)](https://gyazo.com/e0b9d51e03e8ec8ea6ab7b50ef02e5a8)
-[![Image from Gyazo](https://i.gyazo.com/8ae491b3b66bed6d5217ea3bfacd3a95.gif)](https://gyazo.com/8ae491b3b66bed6d5217ea3bfacd3a95)
-[![Image from Gyazo](https://i.gyazo.com/8ae491b3b66bed6d5217ea3bfacd3a95.gif)](https://gyazo.com/8ae491b3b66bed6d5217ea3bfacd3a95)
 
 Final product by the end of today
 [![Image from Gyazo](https://i.gyazo.com/8ae491b3b66bed6d5217ea3bfacd3a95.gif)](https://gyazo.com/8ae491b3b66bed6d5217ea3bfacd3a95)

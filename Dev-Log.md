@@ -1,7 +1,6 @@
 # June. 26
 
 Creating and joining multiplayer lobbies!
-[![Image from Gyazo](https://i.gyazo.com/be842234bb2e7c55437f325edf221286.gif)](https://gyazo.com/be842234bb2e7c55437f325edf221286)
 [![Image from Gyazo](https://i.gyazo.com/e0b9d51e03e8ec8ea6ab7b50ef02e5a8.gif)](https://gyazo.com/e0b9d51e03e8ec8ea6ab7b50ef02e5a8)
 
 Final product by the end of today

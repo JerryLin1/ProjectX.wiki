@@ -1,6 +1,13 @@
 ## 2020
 
 
+### June 27
+More exploration:
+
+
+[![Image from Gyazo](https://i.gyazo.com/f4c9a0f1337370d9a82e9bdc8588e9b6.gif)](https://gyazo.com/f4c9a0f1337370d9a82e9bdc8588e9b6)
+
+
 ### June 26
 **NEW PLAN!** We have decided that we wanted to make a "real", commercial game. We concluded that any multiplayer game would need a lot of concurrent players, content, and replayability to be playable. This would only be possible with good game design (This is our first game), time, and money for servers that we were not willing to spend. Because of this, we decided to use the progress we've made so far and steer course to make a singleplayer, top down roguelite. We discussed the potential inclusion of a P2P cooperative multiplayer mode as well using Mirror. Since we wanted to make this a real game, we could use Steam's own API to bypass the port forwarding that was previously required (If we can't do this, it wouldn't be too much of a loss as our game would be designed for singleplayer anyways. Some games like Risk of Rain were commercial successes even with the port forwarding requirement).
 

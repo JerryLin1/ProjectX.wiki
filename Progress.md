@@ -1,0 +1,48 @@
+## 2020
+
+
+
+### June 25
+Our original knight has now been completely replaced. The shooting mechanic is back once again in the form of a magic attack.
+
+
+[![Image from Gyazo](https://i.gyazo.com/0037730fe0d89665df3a8d0b37e1bbd0.gif)](https://gyazo.com/0037730fe0d89665df3a8d0b37e1bbd0)
+
+
+### June 24
+Work began for a sprite for a hero, who would fire magic projectiles. We also decided that our game would use a 32x32 sprite size for most things (Which is why the sword was scrapped).
+
+
+[![Image from Gyazo](https://i.gyazo.com/2b4eec9cbd44d069aaa3217a7d86d7a8.gif)](https://gyazo.com/2b4eec9cbd44d069aaa3217a7d86d7a8)
+
+
+### June 23
+Using premade assets, it was surprisingly easy to transition to this "true top-down" to more of a 3/4 view top down. Note the animated player character, the collision with tiles, and the player moving behind and in front of objects.
+
+
+[![Image from Gyazo](https://i.gyazo.com/ca02ad0c22f672a9adc9ba3a72648af2.gif)](https://gyazo.com/ca02ad0c22f672a9adc9ba3a72648af2)
+
+
+A very basic menu was created that sent the user to the level when they clicked Play Game.
+
+
+[![Image from Gyazo](https://i.gyazo.com/e90ddc6287d42ecf972eff1337640419.gif)](https://gyazo.com/e90ddc6287d42ecf972eff1337640419)
+
+
+A dummy goblin was created, but did not have proper physics settings, leading to this funny bug.
+
+
+[![Image from Gyazo](https://i.gyazo.com/1f58b23713e7086b047aab70fe106712.gif)](https://gyazo.com/1f58b23713e7086b047aab70fe106712)
+
+
+We had decided that we wanted our game to have some form of multiplayer. At this stage, ProjectX was going to be a fast-paced hero-based 1v1 PvP game (Similar to Battlerite). This basic multiplayer prototype was achieved using Mirror. 
+
+
+[![Image from Gyazo](https://i.gyazo.com/0630864784ae0d07fcba672b998ac866.gif)](https://gyazo.com/0630864784ae0d07fcba672b998ac866)
+
+
+### June 21
+In the very early exploration of Unity, a very basic prototype was created of a top-down shooter. There were walls, a movable player, and a working gun (but nothing to shoot).
+
+
+[![Image from Gyazo](https://i.gyazo.com/32691cfeb4e93794ab2f15a3d05105c6.gif)](https://gyazo.com/32691cfeb4e93794ab2f15a3d05105c6)

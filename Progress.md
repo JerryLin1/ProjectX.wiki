@@ -9,6 +9,7 @@ Our original knight has now been completely replaced. The shooting mechanic is b
 [![Image from Gyazo](https://i.gyazo.com/0037730fe0d89665df3a8d0b37e1bbd0.gif)](https://gyazo.com/0037730fe0d89665df3a8d0b37e1bbd0)
 
 
+As for the multiplayer aspect of things, a problem was realized. Mirror supports P2P multiplayer, meaning that two users can connect to each others network in order to play together, as opposed to using dedicated servers that both users would connect to. With Mirror, one player would be required to forward their port which to most people, is a complicated task and definitely not something you would want from a mainly multiplayer game (There are other methods but they require an understanding of networking that we do not have). Dedicated servers on the other hand, would cost money to upkeep and could be slower that P2P connection. Since our game's main mode was going to be multiplayer
 ### June 24
 Work began for a sprite for a hero, who would fire magic projectiles. We also decided that our game would use a 32x32 sprite size for most things (Which is why the sword was scrapped).
 

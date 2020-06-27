@@ -1,6 +1,25 @@
 ## 2020
 
 
+### June 26
+**NEW PLAN!** We have decided that we wanted to make a "real", commercial game. We concluded that any multiplayer game would need a lot of concurrent players, content, and replayability to be playable. This would only be possible with good game design (This is our first game), time, and money for servers that we were not willing to spend. Because of this, we decided to use the progress we've made so far and steer course to make a singleplayer, top down roguelite. We discussed the potential inclusion of a P2P cooperative multiplayer mode as well using Mirror. Since we wanted to make this a real game, we could use Steam's own API to bypass the port forwarding that was previously required (If we can't do this, it wouldn't be too much of a loss as our game would be designed for singleplayer anyways. Some games like Risk of Rain were commercial successes even with the port forwarding requirement).
+
+
+We also decided to shift the sprite sizes back to a more manageable 16x16 as the one purple hero sprite took much too long to create!
+
+
+Early exploration for art style and sprites:
+
+
+[![Image from Gyazo](https://i.gyazo.com/0206a31ee3507ad9706bc8a1b040a2ec.gif)](https://gyazo.com/0206a31ee3507ad9706bc8a1b040a2ec)
+
+
+[![Image from Gyazo](https://i.gyazo.com/86c231661b1111286d782943ac9c5d9c.gif)](https://gyazo.com/86c231661b1111286d782943ac9c5d9c)
+
+
+[![Image from Gyazo](https://i.gyazo.com/8a9b41a3c589644eb185c8dd46cc54ee.gif)](https://gyazo.com/8a9b41a3c589644eb185c8dd46cc54ee)
+
+
 
 ### June 25
 Our original knight has now been completely replaced. The shooting mechanic is back once again in the form of a magic attack.

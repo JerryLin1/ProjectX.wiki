@@ -1,15 +1,35 @@
 ## 2020
 
 
+### June 28
+
+
+[![Image from Gyazo](https://i.gyazo.com/4a9de9c2ab0f5754b6a372d37e1875df.gif)](https://gyazo.com/4a9de9c2ab0f5754b6a372d37e1875df)
+
+
+Messing with particles
+
+
+[![Image from Gyazo](https://i.gyazo.com/701effefcd7716afa602d2c6db9bc6c2.gif)](https://gyazo.com/701effefcd7716afa602d2c6db9bc6c2)
+
+
+Dash ability with ghost after image.
+
+
 ### June 27
+
+
 More exploration:
 
 
 [![Image from Gyazo](https://i.gyazo.com/f4c9a0f1337370d9a82e9bdc8588e9b6.gif)](https://gyazo.com/f4c9a0f1337370d9a82e9bdc8588e9b6)
 
 
+Not too much work can be shown off here, but a lot of infrastructure code has been finished in preparation for adding in enemies and other NPCs.
+
+
 ### June 26
-**NEW PLAN!** We have decided that we wanted to make a "real", commercial game. We concluded that any multiplayer game would need a lot of concurrent players, content, and replayability to be playable. This would only be possible with good game design (This is our first game), time, and money for servers that we were not willing to spend. Because of this, we decided to use the progress we've made so far and steer course to make a singleplayer, top down roguelite. We discussed the potential inclusion of a P2P cooperative multiplayer mode as well using Mirror. Since we wanted to make this a real game, we could use Steam's own API to bypass the port forwarding that was previously required (If we can't do this, it wouldn't be too much of a loss as our game would be designed for singleplayer anyways. Some games like Risk of Rain were commercial successes even with the port forwarding requirement).
+**NEW PLAN** We have decided that we wanted to make a "real", commercial game. We concluded that any multiplayer game would need a lot of concurrent players, content, and replayability to be playable. This would only be possible with good game design (This is our first game), time, and money for servers that we were not willing to spend. Because of this, we decided to use the progress we've made so far and steer course to make a singleplayer, top down roguelite. We discussed the potential inclusion of a P2P cooperative multiplayer mode as well using Mirror. Since we wanted to make this a real game, we could use Steam's own API to bypass the port forwarding that was previously required (If we can't do this, it wouldn't be too much of a loss as our game would be designed for singleplayer anyways. Some games like Risk of Rain were commercial successes even with the port forwarding requirement).
 
 
 We also decided to shift the sprite sizes back to a more manageable 16x16 as the one purple hero sprite took much too long to create!

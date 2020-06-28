@@ -4,16 +4,23 @@
 ### June 28
 
 
+Messing with particles
+
+
 [![Image from Gyazo](https://i.gyazo.com/4a9de9c2ab0f5754b6a372d37e1875df.gif)](https://gyazo.com/4a9de9c2ab0f5754b6a372d37e1875df)
 
 
-Messing with particles
+Dash ability with ghost after image.
 
 
 [![Image from Gyazo](https://i.gyazo.com/701effefcd7716afa602d2c6db9bc6c2.gif)](https://gyazo.com/701effefcd7716afa602d2c6db9bc6c2)
 
 
-Dash ability with ghost after image.
+Replacing ghost trail with player prefab :0
+
+
+[![Image from Gyazo](https://i.gyazo.com/84a643aa2e1dcd60d6b807b4c9d80255.gif)](https://gyazo.com/84a643aa2e1dcd60d6b807b4c9d80255)
+
 
 
 ### June 27

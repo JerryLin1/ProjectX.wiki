@@ -4,6 +4,7 @@
 ### June 28
 
 Today, we added a melee combat system and a basic dash ability for our player character.
+The feather and the clock are prototype objects that give the player buffs. The feather provides extra movement speed and the clock provides cooldown reduction. We have implemented an Item class and Inventory system so adding items is very easy and intuitive as a result of our code's modularity.
 ![Gif](https://i.imgur.com/TM9csAu.gif)
 
 

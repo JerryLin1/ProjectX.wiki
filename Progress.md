@@ -3,9 +3,11 @@
 
 ### June 28
 
-
 Today, we added a melee combat system and a basic dash ability for our player character.
-<blockquote class="imgur-embed-pub" lang="en" data-id="TM9csAu"><a href="//imgur.com/TM9csAu"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![Gif](https://i.imgur.com/TM9csAu.gif)
+
+
+
 
 ### June 27
 

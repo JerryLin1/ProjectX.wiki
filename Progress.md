@@ -4,7 +4,7 @@
 ### June 28
 
 
-Today, we added a melee combat system and a basic dash ability for our player character
+Today, we added a melee combat system and a basic dash ability for our player character.
 
 
 ### June 27

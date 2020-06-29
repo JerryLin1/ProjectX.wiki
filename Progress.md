@@ -4,28 +4,7 @@
 ### June 28
 
 
-Messing with particles
-
-
-[![Image from Gyazo](https://i.gyazo.com/4a9de9c2ab0f5754b6a372d37e1875df.gif)](https://gyazo.com/4a9de9c2ab0f5754b6a372d37e1875df)
-
-
-Dash ability with ghost after image.
-
-
-[![Image from Gyazo](https://i.gyazo.com/701effefcd7716afa602d2c6db9bc6c2.gif)](https://gyazo.com/701effefcd7716afa602d2c6db9bc6c2)
-
-
-Replacing ghost trail with player prefab :0
-
-
-[![Image from Gyazo](https://i.gyazo.com/84a643aa2e1dcd60d6b807b4c9d80255.gif)](https://gyazo.com/84a643aa2e1dcd60d6b807b4c9d80255)'
-
-
-Items have been added. Feather increases movement speed by a small amount, and the Watch allows you to use abilities slightly faster.
-
-
-[![Image from Gyazo](https://i.gyazo.com/f2f10ff73d35e0245217ee39ff44588c.gif)](https://gyazo.com/f2f10ff73d35e0245217ee39ff44588c)
+Today, we added a melee combat system and a basic dash ability for our player character
 
 
 ### June 27

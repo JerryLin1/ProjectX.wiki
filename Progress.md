@@ -19,8 +19,13 @@ Dash ability with ghost after image.
 Replacing ghost trail with player prefab :0
 
 
-[![Image from Gyazo](https://i.gyazo.com/84a643aa2e1dcd60d6b807b4c9d80255.gif)](https://gyazo.com/84a643aa2e1dcd60d6b807b4c9d80255)
+[![Image from Gyazo](https://i.gyazo.com/84a643aa2e1dcd60d6b807b4c9d80255.gif)](https://gyazo.com/84a643aa2e1dcd60d6b807b4c9d80255)'
 
+
+Items have been added. Feather increases movement speed by a small amount, and the Watch allows you to use abilities slightly faster.
+
+
+[![Image from Gyazo](https://i.gyazo.com/f2f10ff73d35e0245217ee39ff44588c.gif)](https://gyazo.com/f2f10ff73d35e0245217ee39ff44588c)
 
 
 ### June 27

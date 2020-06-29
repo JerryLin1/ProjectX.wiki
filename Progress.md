@@ -63,17 +63,11 @@ Early exploration for art style and sprites:
 ### June 25
 Our original knight has now been completely replaced. The shooting mechanic is back once again in the form of a magic attack.
 
-
-[![Image from Gyazo](https://i.gyazo.com/0037730fe0d89665df3a8d0b37e1bbd0.gif)](https://gyazo.com/0037730fe0d89665df3a8d0b37e1bbd0)
-
-
 As for the multiplayer aspect of things, a problem was realized. Mirror supports P2P multiplayer, meaning that two users can connect to each others network in order to play together, as opposed to using dedicated servers that both users would connect to. With Mirror, one player would be required to forward their port which to most people, is a complicated task and definitely not something you would want from a mainly multiplayer game (There are other methods but they require an understanding of networking that we do not have). Dedicated servers on the other hand, would cost money to upkeep and could be slower that P2P connection. Since our game's main mode was going to be multiplayer, we made the soft decision to use dedicated servers with Photon Unity Networking 2's free 20 concurrent player server. They would be limited, but would provide players with an easy way to connect to games. I was personally OK with this heavy restriction, as to me (Jerry), this project was going to be more of a learning experience than an attempt at success.
 
 
 [![Image from Gyazo](https://i.gyazo.com/e0b9d51e03e8ec8ea6ab7b50ef02e5a8.gif)](https://gyazo.com/e0b9d51e03e8ec8ea6ab7b50ef02e5a8)
 
-
-[![Image from Gyazo](https://i.gyazo.com/be842234bb2e7c55437f325edf221286.gif)](https://gyazo.com/be842234bb2e7c55437f325edf221286)
 
 ### June 24
 Work began for a sprite for a hero, who would fire magic projectiles. We also decided that our game would use a 32x32 sprite size for most things (Which is why the sword was scrapped).
@@ -93,12 +87,6 @@ A very basic menu was created that sent the user to the level when they clicked 
 
 
 [![Image from Gyazo](https://i.gyazo.com/e90ddc6287d42ecf972eff1337640419.gif)](https://gyazo.com/e90ddc6287d42ecf972eff1337640419)
-
-
-A dummy goblin was created, but did not have proper physics settings, leading to this funny bug.
-
-
-[![Image from Gyazo](https://i.gyazo.com/1f58b23713e7086b047aab70fe106712.gif)](https://gyazo.com/1f58b23713e7086b047aab70fe106712)
 
 
 We had decided that we wanted our game to have some form of multiplayer. At this stage, ProjectX was going to be a fast-paced hero-based 1v1 PvP game (Similar to Battlerite). This basic multiplayer prototype was achieved using Mirror. 

@@ -6,7 +6,7 @@ The combat system is now looking very slick. We added directional hitboxes and s
 
 We've also added a new ability: Blink Dagger. The player can throw a dagger and teleport to it within 5 seconds. Additionally, we have a basic inventory HUD functional and more items are being created.
 
-![Gif](https://i.imgur.com/8v79aeX.gif)
+[![Gif](https://i.imgur.com/8v79aeX.gif)](https://i.imgur.com/8v79aeX.gif)
 ![Gif](https://i.imgur.com/ZjOWoPC.gif)
 
 

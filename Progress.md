@@ -1,5 +1,14 @@
 ## 2020
 
+### July 1
+
+The combat system is now looking very slick. We added directional hitboxes and smoother, more robust animations. In addition, the player mini-dashes while attacking as long as the left mouse button is being held down. 
+
+We've also added a new ability: Blink Dagger. The player can throw a dagger and teleport to it within 5 seconds. Additionally, we have a basic inventory HUD functional and more items are being created.
+
+![Gif](https://i.imgur.com/8v79aeX.gif)
+![Gif](https://i.imgur.com/ZjOWoPC.gif)
+
 
 ### June 28
 

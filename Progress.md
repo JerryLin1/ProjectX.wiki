@@ -1,6 +1,6 @@
 ## 2020
 
-### July 1
+### June 30
 
 The combat system is now looking very slick. We added directional hitboxes and smoother, more robust animations. In addition, the player mini-dashes while attacking as long as the left mouse button is being held down. 
 

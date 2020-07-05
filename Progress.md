@@ -1,5 +1,10 @@
 ## 2020
 
+### July 4
+
+We now have an ability HUD, better animations, and less buggy abilities overall. Players now have to pick up abilities to use them.
+[![Gif](https://i.imgur.com/ELpFbgP.gif)](https://i.imgur.com/ELpFbgP.gif)
+
 ### June 30
 
 The combat system is now looking very slick. We added directional hitboxes and smoother, more robust animations. In addition, the player mini-dashes while attacking as long as the left mouse button is being held down. 

@@ -1,4 +1,12 @@
 ## 2020
+### July 8
+
+
+There is now a basic goblin enemy AI that will follow the player around and attack if they are close enough. 
+
+
+[![Image from Gyazo](https://i.gyazo.com/50bfe424ef75e194fae8af0024430b2f.gif)](https://gyazo.com/50bfe424ef75e194fae8af0024430b2f)
+
 
 ### July 4
 

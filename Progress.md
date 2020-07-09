@@ -8,6 +8,9 @@ There is now a basic goblin enemy AI that will follow the player around and atta
 [![Image from Gyazo](https://i.gyazo.com/50bfe424ef75e194fae8af0024430b2f.gif)](https://gyazo.com/50bfe424ef75e194fae8af0024430b2f)
 
 
+Additionally, a lot of work has been done on the backend parts of the game. Once procedural generation is done and combat is finalized, we should be able to work more on content.
+
+
 ### July 4
 
 We now have an ability HUD, better animations, and less buggy abilities overall. Players now have to pick up abilities to use them.

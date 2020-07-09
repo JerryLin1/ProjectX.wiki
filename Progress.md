@@ -5,7 +5,7 @@
 There is now a basic goblin enemy AI that will follow the player around and attack if they are close enough. 
 
 
-[![Gif](https://i.imgur.com/etSYUwQ.gif)](https://i.imgur.com/RWKxkTf.gif)
+[![Gif](https://i.imgur.com/h4c3vvf.gif)](https://i.imgur.com/h4c3vvf.gif)
 
 
 Additionally, a lot of work has been done on the backend parts of the game. Once procedural generation is done and combat is finalized, we should be able to work more on content.

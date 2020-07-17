@@ -1,4 +1,9 @@
 ## 2020
+### July 17
+
+Some new graphical shader updates and new sprites. Most items have been implemented and our inventory and ability systems are fully functional. 
+
+
 ### July 8
 
 

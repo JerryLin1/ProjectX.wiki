@@ -1,7 +1,9 @@
 ## 2020
 ### July 17
 
-Some new graphical shader updates and new sprites. Most items have been implemented and our inventory and ability systems are fully functional. 
+Some new graphical shader updates and new sprites. Most items have been implemented and our inventory and ability systems are fully functional. In addition, players and enemies have on hit animations and can die now. 
+
+[![Gif](https://i.imgur.com/fmJdX44.giff)](https://i.imgur.com/fmJdX44.gif)
 
 
 ### July 8

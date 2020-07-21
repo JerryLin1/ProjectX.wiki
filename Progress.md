@@ -1,9 +1,21 @@
 ## 2020
+
+### July 20
+
+We added a lot of new UI in the past few days. There is now a health bar and a better ability interface. In addition, we have smoother attack animations and more items.
+
+[![Gif](https://i.imgur.com/GGsBj71.gif)](https://i.imgur.com/GGsBj71.gif)
+
+In the above gif, there is no screen shake when you attack. After adding screen shake, you can see a noticeable difference in game feel. The game feels satisfying and combat in general feels more responsive.
+
+[![Gif](https://i.imgur.com/Aqe5luT.gif)](https://i.imgur.com/Aqe5luT.gif)
+
+
 ### July 17
 
 Some new graphical shader updates and new sprites. Most items have been implemented and our inventory and ability systems are fully functional. In addition, players and enemies have on hit animations and can die now. 
 
-[![Gif](https://i.imgur.com/fmJdX44.giff)](https://i.imgur.com/fmJdX44.gif)
+[![Gif](https://i.imgur.com/fmJdX44.gif)](https://i.imgur.com/fmJdX44.gif)
 
 
 ### July 8

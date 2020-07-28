@@ -11,3 +11,8 @@ Months later, we have decided to switch over to the Unity engine to make our gam
 We've decided to change up some core concepts in our game design this time around. ProjectX will be a 3/4 top down perspective fighter game with a small roster of different heroes players can pick. It will be a very mechanical game that focuses on the skill of individual players.
 
 We are making progress much faster than when we were working on ProjectW. Turns out using an actual game engine is a lot more efficient than trying to make an engine yourself. You can check out (hopefully) daily updates in the Dev Log section of our Wiki.
+
+
+### July. 27 Update
+
+From July. 25 -27, we participated in the Ninth ScoreSpace Game Jam. Using our experience programming games so far, we created the game Skelascent where you play as a skeleton who is trying to escape an endless dungeon while being chased by enemies. The link can be found here: https://itch.io/jam/scorejam9/rate/712751#post-1765577
